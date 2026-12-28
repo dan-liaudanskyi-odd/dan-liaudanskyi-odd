@@ -1,58 +1,50 @@
-<h1 align="center">😎Wake up samurai, today we will do some devops stuff👹</h1>
+# Danylo Liaudanskyi
 
-###
+**PhD student in radio engineering · DevOps / MLOps engineer** · Kyiv, Ukraine
 
-<div align="center">
-  <img height="500" src="https://media1.tenor.com/m/lacCfyorzEwAAAAd/enbiyaemre-samurai-jack.gif"  />
-</div>
+I study how video from remotely operated robots behaves on unstable radio links, and I build the models and test benches to measure it.
 
-###
+## Research
 
-<p align="left">My name is Dan, I am a DevOps and MLOps engineer from Ukraine</p>
+**Thesis topic:** *Methods of adaptive video signal processing in automated robotic systems*
+Department of Applied Radio Engineering, Igor Sikorsky Kyiv Polytechnic Institute
 
-###
+When a robot is driven by video, the operator needs a picture that is current, not just sharp. I work on what happens to that picture when the link fails or slows down:
 
-<h2 align="left">About me</h2>
+- **Video over satellite and cellular links:** short outages, queueing and packet loss on Starlink, LTE and 5G
+- **The whole video path:** encoder, transport, receive buffer, decoder and screen, and how each stage adds delay or stale frames
+- **Channel modelling:** simulating a Starlink link from measured traces to test video streams repeatably
+- **Lightweight methods:** using motion telemetry to keep the operator's view up to date, within a robot's limited computing budget
 
-###
+Applications: infrastructure inspection, agriculture, mining, and search and rescue.
 
-<p align="left">I have experience setting up cloud services, containerization (Docker, Kubernetes), and implementing CI/CD pipelines using cutting-edge tools. <br><br>I also enjoy experimenting with machine learning and integrating AI into real-world products using MLOps practices</p>
+**How I work:** I fix the success criteria before running an experiment, compare against the strongest simple baseline, and count negative results as results.
 
-###
+## Publications
 
-<h2 align="left">✨My tech stack (is still growing up😄)</h2>
+- *Multi-Criteria Evaluation of Video Deblurring Algorithms for Deployment in Autonomous Robotic Systems*. Accepted, Visnyk NTUU KPI, Series Radiotekhnika Radioaparatobuduvannia
 
-###
+## Side project: a smart home that handles power outages
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=aws" height="40" alt="amazonwebservices logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=docker" height="40" alt="docker logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=kubernetes" height="40" alt="kubernetes logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/argocd/argocd-original.svg" height="40" alt="argocd logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=bash" height="40" alt="bash logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=py" height="40" alt="python logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=prometheus" height="40" alt="prometheus logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=grafana" height="40" alt="grafana logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=githubactions" height="40" alt="githubactions logo"  />
-  <img width="12" />
-  <img src="https://cdn.simpleicons.org/gitlab/FC6D26" height="40" alt="gitlab logo"  />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=jenkins" height="40" alt="jenkins logo"  />
-</div>
+A Home Assistant system I write and run at home (private code):
 
-###
+- **Energy:** reads the home battery over Bluetooth LE and the inverter over the network, detects grid outages, and controls heavy appliances by rules
+- **Voice:** an assistant that speaks Ukrainian, with a wake word I trained myself, local speech recognition and synthesis, and an LLM for open questions and web search
+- **Reliability:** test harnesses for the automation rules, alerts, backups and measured availability
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dliaudan&hide_title=false&hide_rank=false&show_icons=true&include_all_commits=true&count_private=true&disable_animations=false&theme=dracula&locale=en&hide_border=false&order=1" height="150" alt="stats graph"  />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=dliaudan&locale=en&hide_title=false&layout=compact&card_width=320&langs_count=5&theme=dracula&hide_border=false&order=2" height="150" alt="languages graph"  />
-</div>
+## Engineering
 
-###
+I also build cloud infrastructure, data pipelines and ML delivery.
+
+| Area | Tools |
+|---|---|
+| Languages | Python, Go, Rust, TypeScript, C++, Bash |
+| Video and signals | FFmpeg, PyAV, GStreamer, OpenCV, NumPy, SciPy, CUDA |
+| AI and ML | PyTorch, scikit-learn, Claude API, Amazon Bedrock, Gemini API, Claude Code, multi-agent LLM pipelines |
+| MLOps and data | MLflow, DVC, Airflow, AWS Glue, pandas |
+| Infrastructure | AWS, Kubernetes, Helm, Docker, Terraform, Terragrunt |
+| Delivery | GitHub Actions, GitLab CI, Jenkins, Argo CD |
+| Monitoring | Prometheus, Grafana |
+| Smart home | Home Assistant, Bluetooth LE, Whisper, Piper, openWakeWord |
+
+**Public code:** [k8s-controllers-template](https://github.com/dan-liaudanskyi-odd/k8s-controllers-template), the basics of Kubernetes controllers in Go
